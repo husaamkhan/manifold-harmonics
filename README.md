@@ -64,6 +64,6 @@ RANGE can be:
     python main.py meshes/bunny.obj --filter --filter-range high:25
     python main.py meshes/camel.obj --laplacian geometric --amplify 4 --amp-range high:50
  
-Reconstruction will be saved to output/reconstructed_<mesh file name>.
+Reconstruction will be saved to output/reconstructed_(mesh file name).
  
 
